@@ -11,6 +11,7 @@
 * Special skills: Singing
 * Github: //github.com/Soubhagya-Hundekar
 
+# Student 2
 * Image: 
 * Name: Chetan Sankannavar
 * Address: Kle Technological University,Hubballi
@@ -18,6 +19,7 @@
 * Interests: Video games
 * Github: //github.com/01fe23bec266
 
+# Student 3
 * Image: 
 * Name: Kiran Nityanand Dharani
 * Address: Kle Technological University,Hubballi
@@ -25,6 +27,7 @@
 * Interests: Drawing
 * Github: //github.com/KiranNityananddharani
 
+# Student 4
 * Image: 
 * Name: Nikhita M Naik
 * Address: Kle Technological University,Hubballi
