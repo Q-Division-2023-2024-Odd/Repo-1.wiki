@@ -9,4 +9,26 @@
 * Email: 01fe23bec272@kletech.ac.in
 * Interests: Reading
 * Special skills: Singing
-* Github: //gethub.com/Soubhagya-Hundekar
+* Github: //github.com/Soubhagya-Hundekar
+
+* Image: 
+* Name: Chetan Sankannavar
+* Address: Kle Technological University,Hubballi
+* Email: 01fe23bec266@kletech.ac.in
+* Interests: Video games
+* Github: //github.com/01fe23bec266
+
+* Image: 
+* Name: Kiran Nityanand Dharani
+* Address: Kle Technological University,Hubballi
+* Email: 01fe23bec264@kletech.ac.in
+* Interests: Drawing
+* Github: //github.com/KiranNityananddharani
+
+* Image: 
+* Name: Nikhita Naik
+* Address: Kle Technological University,Hubballi
+* Email: 01fe23bec26@kletech.ac.in
+* Interests: Drawing
+* Github: //github.com/KiranNityananddharani
+
