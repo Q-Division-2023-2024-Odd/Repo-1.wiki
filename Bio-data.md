@@ -26,9 +26,10 @@
 * Github: //github.com/KiranNityananddharani
 
 * Image: 
-* Name: Nikhita Naik
+* Name: Nikhita M Naik
 * Address: Kle Technological University,Hubballi
-* Email: 01fe23bec26@kletech.ac.in
-* Interests: Drawing
-* Github: //github.com/KiranNityananddharani
+* Email: 01fe23bec270@kletech.ac.in
+* Interests: Reading
+* Special Skills: Drawing
+* Github: //github.com/Nikhita Naik
 
