@@ -1,4 +1,5 @@
 |sl.no|Name|Photo|Email|Interest|
 |-----|----|-----|-----|--------|
 |1|Soubhagya S Hundekar|![image](https://github.com/Q-Division-2023-2024-Odd/Repo-1/assets/146199469/a0b842e9-8a9d-49b3-bf2b-27b2601d6efc)|01fe23bec272@kletech.ac.in|Reading|
-|2|Chetan Sankannavar|
+|2|Chetan Sankannavar|![image](https://github.com/Q-Division-2023-2024-Odd/Repo-1/assets/146199469/c556d5c4-58bf-44ab-b3e9-e5097686643b)|01fe23bec266@kletech.ac.in|Video Games|
+|3|Kiran Nityanand Dharani|
